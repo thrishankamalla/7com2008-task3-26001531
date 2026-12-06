@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7COM2008 - Student 26001531</title>
+    <style>
+        body {
+            font-family: Georgia, serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            background: #fafafa;
+            color: #222;
+            line-height: 1.6;
+        }
+        header {
+            border-bottom: 3px solid #004a86;
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+        }
+        h1 { color: #004a86; margin-bottom: 0; }
+        h2 { color: #004a86; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+        .meta { color: #666; font-size: 0.95em; }
+        .card {
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 18px 24px;
+            margin: 16px 0;
+        }
+        footer {
+            margin-top: 40px;
+            font-size: 0.85em;
+            color: #888;
+            border-top: 1px solid #ddd;
+            padding-top: 10px;
+        }
+        code {
+            background: #eee;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cloud Networking Demo Site</h1>
+        <p class="meta">7COM2008 - Wireless, Mobile and Cloud Networking - Task 3</p>
+    </header>
+
+    <section class="card">
+        <h2>About this site</h2>
+        <p>
+            This is a simple static website deployed on <strong>Render.com</strong> from a
+            GitHub repository. It is served over HTTPS from Render's edge and is reached
+            from inside a Mininet emulated network via a NAT gateway.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>How it is reached</h2>
+        <p>
+            Host <code>h1</code> in the Mininet topology opens an xterm and issues
+            <code>curl</code> (or <code>lynx</code>) against this URL. Traffic leaves
+            through the NAT node <code>nat0</code>, is routed by the host operating
+            system across the public Internet to Render.com, and the HTML returned is
+            printed inside the xterm.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Topology summary</h2>
+        <ul>
+            <li>3 OpenFlow switches: s1, s2, s3</li>
+            <li>2 hosts: h1 (10.0.0.1), h2 (10.0.0.2)</li>
+            <li>NAT gateway at 10.0.0.254</li>
+        </ul>
+    </section>
+
+    <footer>
+        Student ID: 26001531 - University of Hertfordshire - Academic Year 2026/27
+    </footer>
+</body>
+</html>
